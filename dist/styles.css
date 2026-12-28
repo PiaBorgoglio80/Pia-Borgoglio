@@ -174,3 +174,13 @@
 .ops-message{margin:12px 0 0;color:#a4e1cb;font-size:14px;min-height:21px}
 .ops-empty{padding:15px;color:var(--muted);font-size:15px}
 @media(max-width:700px){.ops-top,.ops-main{padding:18px}.ops-top{align-items:flex-start;flex-direction:column}.ops-tenant{width:100%}.ops-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.ops-chart,.ops-workspace{grid-template-columns:1fr;gap:14px}.ops-controls,.ops-footer{flex-direction:column;align-items:stretch}.ops-filters{grid-template-columns:1fr 1fr}.ops-filters label:first-child{grid-column:1/-1}.ops-list{max-height:265px}.ops-kpis>div{padding:13px}.ops-detail{padding:16px}}
+
+/* Independent SignalDesk portfolio project, aligned with existing featured cards. */
+.signaldesk-project{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center}
+.signaldesk-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.featured-copy .signaldesk-note{font-size:13px;color:var(--muted);line-height:1.55;margin:14px 0 0}
+.signaldesk-screen{margin:0;min-width:0;padding:8px;background:var(--deep);border:1px solid var(--border);border-radius:8px}
+.signaldesk-screen img{width:100%;height:auto;border-radius:4px}
+.signaldesk-screen figcaption{padding:8px 5px 3px;color:var(--muted);font-size:13px;line-height:1.45}
+@media(max-width:900px){.signaldesk-project{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){.signaldesk-actions .button{width:100%;text-align:center;padding-inline:12px}}
