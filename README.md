@@ -1,9 +1,16 @@
-### Hola! Soy Pia 👋
+# Portfolio profesional — Pía Borgoglio
 
-🎓 Full Stack Developer formada en el bootcamp de Soy Henry  
-🔧 Me especializo en el desarrollo Backend con Node.js y NestJS  
-🗃️ Trabajo con bases de datos relacionales y multitenencia en PostgreSQL  
-📬 También fui TA ayudando a otros/as estudiantes a resolver desafíos técnicos  
-💻 En mi perfil vas a encontrar proyectos individuales y grupales reales
+Portfolio personal de desarrollo Full Stack: proyectos, casos técnicos, experiencia y demostración interactiva. Las ilustraciones y la demo de SOS utilizan datos ficticios y no están conectadas al sistema real.
 
-🌱 Estoy buscando mi primera experiencia como desarrolladora. ¡Gracias por pasar!
+## Estructura
+
+- `dist/`: sitio estático (HTML, CSS, JavaScript y recursos visuales).
+- `netlify.toml`: configuración para publicar el directorio `dist` en Netlify, sin paso de compilación.
+
+## Desarrollo local
+
+```bash
+python -m http.server 8000 --directory dist
+```
+
+Abrir `http://localhost:8000`.
