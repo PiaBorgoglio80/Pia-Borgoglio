@@ -184,3 +184,12 @@
 .signaldesk-screen figcaption{padding:8px 5px 3px;color:var(--muted);font-size:13px;line-height:1.45}
 @media(max-width:900px){.signaldesk-project{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:480px){.signaldesk-actions .button{width:100%;text-align:center;padding-inline:12px}}
+
+
+.signaldesk-video{grid-column:1/-1;min-width:0;border-top:1px solid var(--border);padding-top:24px;scroll-margin-top:100px}
+.signaldesk-video-heading{margin:0 0 14px}
+.signaldesk-video-heading h4{font-size:21px;margin:0 0 6px;color:var(--text)}
+.signaldesk-video-heading p,.signaldesk-video-note{color:var(--muted);font-size:14px;line-height:1.6}
+.signaldesk-player{display:block;width:100%;max-width:850px;height:auto;max-height:75vh;margin:0 auto;background:#10213a;border:1px solid var(--border);border-radius:8px}
+.signaldesk-video-note{text-align:center;margin:10px 0 0;font-size:12px}
+@media(max-width:580px){.signaldesk-video{padding-top:18px}.signaldesk-player{max-height:none}}
