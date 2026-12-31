@@ -193,3 +193,87 @@
 .signaldesk-player{display:block;width:100%;max-width:850px;height:auto;max-height:75vh;margin:0 auto;background:#10213a;border:1px solid var(--border);border-radius:8px}
 .signaldesk-video-note{text-align:center;margin:10px 0 0;font-size:12px}
 @media(max-width:580px){.signaldesk-video{padding-top:18px}.signaldesk-player{max-height:none}}
+
+/* Portfolio navigation, bilingual pages and progressive disclosure. */
+.skip-link{position:fixed;top:8px;left:8px;z-index:100;transform:translateY(-150%);background:#def1ff;color:#091525;padding:10px 16px;border-radius:6px;font-weight:700}
+.skip-link:focus{transform:translateY(0)}
+.nav{gap:16px}
+.nav-links{gap:clamp(10px,1.4vw,23px);font-size:13px}
+.nav-links a{white-space:nowrap}
+.nav-controls{display:flex;align-items:center;gap:10px;flex-shrink:0}
+.language-switch{display:inline-flex;border:1px solid #4c6b83;border-radius:7px;overflow:hidden;background:#0d1d2c}
+.language-switch a{display:grid;place-items:center;min-height:40px;min-width:38px;font-size:13px;font-weight:750;color:#b2c5d5}
+.language-switch a[aria-current="page"]{background:#b2d7ed;color:#091525}
+.language-switch a:focus-visible{outline-offset:-3px;outline-color:#fff}
+.cv-links{display:flex;flex-wrap:wrap;align-items:center;gap:7px 12px;margin:0 0 20px;color:#b2c5d5;font-size:13px}
+.cv-links>span{font-weight:650}
+.cv-links a{display:inline-flex;align-items:center;min-height:42px;border:1px solid #3c5b71;border-radius:6px;padding:7px 11px;color:#d9edfa;font-weight:650;text-decoration:underline;text-underline-offset:3px}
+.cv-links a:hover{background:#1b364b}
+.contact-links .cv-links{margin:8px 0 0}
+.disclosure{border:1px solid #3b556b;border-radius:9px;background:#0e2032;min-width:0;overflow:hidden}
+.disclosure>summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:12px;padding:15px 18px;font-weight:700;color:var(--text);line-height:1.4;min-height:54px}
+.disclosure>summary::-webkit-details-marker{display:none}
+.disclosure>summary::after{content:"+";flex-shrink:0;display:grid;place-items:center;width:27px;height:27px;background:#203e54;color:#c6e5fa;border-radius:5px;font-size:20px;font-weight:400;margin-left:auto}
+.disclosure[open]>summary::after{content:"−"}
+.disclosure>summary:hover{background:#162f44}
+.disclosure>summary:focus-visible{outline-offset:-3px}
+.disclosure[open]>summary{border-bottom:1px solid #3b556b}
+.video-disclosure,.gallery-disclosure{grid-column:1/-1;scroll-margin-top:12px}
+.signaldesk-video{padding:20px;border:0;margin:0;scroll-margin-top:0}
+.signaldesk-player{height:auto;max-width:100%;display:block}
+.gallery-disclosure>.sos-gallery{padding:18px;margin:0}
+.gallery-disclosure>.berck-gallery{padding:14px}
+.capability-disclosure{margin-top:18px}
+.capability-disclosure>.capability-grid{padding:18px}
+.case-clusters{display:grid;gap:14px}
+.case-cluster>.case-grid{padding:18px;grid-template-columns:repeat(3,minmax(0,1fr))}
+.disclosure-count{font-size:12px;white-space:nowrap;font-weight:600;color:#afc7d8;border:1px solid #3b556b;border-radius:20px;padding:3px 9px;margin-left:auto}
+.case-cluster>summary::after{margin-left:0}
+.case-cluster .case{min-width:0}
+.section{padding-block:60px}
+.featured-sos,.featured-berck{min-width:0}
+.featured-copy,.signaldesk-screen,.hero-copy{min-width:0}
+.hero .actions{margin-bottom:10px}
+@media(max-width:1160px){
+  .nav{min-height:70px}
+  .menu{display:block;border:1px solid #496780;background:#0d1d2c;color:var(--text);min-height:44px;padding:6px 12px;border-radius:6px;font-weight:650;font-size:13px}
+  .nav-links{display:none;position:absolute;top:100%;left:0;right:0;padding:12px max(18px,calc((100% - 1000px)/2));background:#102238;flex-direction:column;align-items:stretch;gap:5px;max-height:calc(100dvh - 75px);overflow:auto;box-shadow:0 16px 25px #0005}
+  .nav-links.open{display:flex}
+  .nav-links a{padding:12px 14px;white-space:normal;min-height:44px}
+  .nav-controls{margin-left:auto}
+}
+@media(max-width:900px){.case-cluster>.case-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){
+  html{scroll-padding-top:75px}
+  .nav{min-height:64px;gap:8px}
+  .nav .brand{gap:6px;font-size:14px}
+  .nav .mark{font-size:21px}
+  .language-switch a{min-width:34px;min-height:42px}
+  .nav-controls{gap:7px}
+  .section{padding-block:40px}
+  .hero{min-height:auto;padding-block:30px 36px}
+  .hero h1{font-size:clamp(2.7rem,11.5vw,4rem);overflow-wrap:normal}
+  .hero .role{margin-top:18px}
+  .hero .intro{line-height:1.55;margin-bottom:18px}
+  .hero .actions .button{flex:1 1 120px;padding-inline:12px}
+  .cv-links{margin-bottom:13px;gap:6px}
+  .cv-links>span{flex-basis:100%}
+  .cv-links a{min-height:44px;padding:7px 9px}
+  .case-cluster>.case-grid{grid-template-columns:minmax(0,1fr);padding:12px}
+  .disclosure>summary{padding:12px;gap:8px;font-size:15px}
+  .disclosure-count{font-size:11px;padding:3px 6px}
+  .gallery-disclosure>.sos-gallery,.gallery-disclosure>.berck-gallery,.capability-disclosure>.capability-grid,.signaldesk-video{padding:12px}
+  .case-grid,.case-cluster>.case-grid{gap:12px}
+  .button, .ops-button, .ops-event, select, input[type=search]{min-height:44px}
+  .signaldesk-actions .button{white-space:normal;text-align:center}
+  .featured-copy .button{margin-bottom:5px}
+  .contact-links .cv-links a{flex:1 1 auto}
+}
+@media(max-width:365px){
+ .nav .brand-name{font-size:12px}
+ .nav .brand{gap:4px}
+ .nav-controls{gap:5px}
+ .nav .menu{padding-inline:8px}
+ .language-switch a{min-width:31px}
+ .disclosure-count{display:none}
+}
